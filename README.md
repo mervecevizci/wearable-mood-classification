@@ -1,2 +1,2 @@
 # wearable-mood-classification
-Interpretable machine learning for mood classification using wearable sensor and EMA data
+Leakage-controlled, participant-grouped nested cross-validation for testing whether wearable sensor features add to EMA in momentary mood classification
